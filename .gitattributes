@@ -1,0 +1,7 @@
+*.bat text eol=crlf
+README_UA.txt text eol=crlf
+*.pyw text eol=lf
+*.md text eol=lf
+*.png binary
+*.ico binary
+*.ttf binary
